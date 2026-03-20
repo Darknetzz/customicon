@@ -1,5 +1,11 @@
 # Custom Icon Shortcut Plugin
 
+> **Repository status:** This repository is archived and kept for historical reference.
+> Active development moved to the `customicon/` folder in the monorepo:
+> [Darknetzz/dokuwiki-plugins](https://github.com/Darknetzz/dokuwiki-plugins).
+>
+> If you need updates, fixes, or to contribute, please use the monorepo.
+
 A DokuWiki plugin that provides a simple syntax shortcut for displaying icons from a remote icon repository.
 
 ## Description
